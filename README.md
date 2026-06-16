@@ -20,7 +20,7 @@ It's good at:
 In Claude Code:
 
 ```
-/plugin marketplace add SIMON_GH_USERNAME/cleaner-skill
+/plugin marketplace add simonleyton/cleaner-skill
 /plugin install cleaner
 ```
 
@@ -29,7 +29,7 @@ Update later with `/plugin marketplace update`.
 ### Option B — Copy the folder (no plugin system)
 
 ```bash
-git clone https://github.com/SIMON_GH_USERNAME/cleaner-skill.git
+git clone https://github.com/simonleyton/cleaner-skill.git
 cp -R cleaner-skill/skills/cleaner ~/.claude/skills/      # personal, every project
 # or
 cp -R cleaner-skill/skills/cleaner .claude/skills/        # one repo only
