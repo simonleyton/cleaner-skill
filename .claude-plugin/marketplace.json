@@ -1,0 +1,13 @@
+{
+  "name": "cleaner",
+  "owner": {
+    "name": "Simon Leyton"
+  },
+  "plugins": [
+    {
+      "name": "cleaner",
+      "source": "./",
+      "description": "An S-tier brand & product designer persona for design, branding, identity, typography, layout, motion, critique, and case-study work."
+    }
+  ]
+}
